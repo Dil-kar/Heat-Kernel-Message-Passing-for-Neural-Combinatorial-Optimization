@@ -1,0 +1,19 @@
+sub_exp,model,label,mad_first,mad_last,ratio,coverage_pct,gap_vs_2opt
+9a_mad,GNN,GNN Baseline,2.4915497303009033,4.418658256530762,1.7734577811616774,,
+9a_mad,GAT,GAT Baseline,2.5456788539886475,15.106091499328613,5.934013033524054,,
+9a_mad,HeatKernelFeatureGNN,GNN + HK Features,2.457759380340576,5.744529724121094,2.337303549662918,,
+9a_mad,HeatKernelDistanceGNN,GNN + HK Distance,2.4451773166656494,60.496803283691406,24.741274536160578,,
+9a_mad,HeatKernelFull,HK Full (Ours),2.4411933422088623,80.48258209228516,32.968540712209766,,
+9a_mad,HeatKernelHierarchical,HK Hierarchical,2.453120708465576,1.5357810258865356,0.6260519592550174,,
+9b_erf,GNN,GNN Baseline,,,,68.00000071525574,
+9b_erf,GAT,GAT Baseline,,,,97.99999594688416,
+9b_erf,HeatKernelFeatureGNN,GNN + HK Features,,,,69.9999988079071,
+9b_erf,HeatKernelDistanceGNN,GNN + HK Distance,,,,1.9999999552965164,
+9b_erf,HeatKernelFull,HK Full (Ours),,,,5.999999865889549,
+9b_erf,HeatKernelHierarchical,HK Hierarchical,,,,1.9999999552965164,
+9c_longrange,GNN,GNN Baseline,,,,,2.6101748153093496
+9c_longrange,GAT,GAT Baseline,,,,,4.242328630528541
+9c_longrange,HeatKernelFeatureGNN,GNN + HK Features,,,,,2.0997546500725917
+9c_longrange,HeatKernelDistanceGNN,GNN + HK Distance,,,,,2.802805714134137
+9c_longrange,HeatKernelFull,HK Full (Ours),,,,,2.802805714134137
+9c_longrange,HeatKernelHierarchical,HK Hierarchical,,,,,2.7956887287190506

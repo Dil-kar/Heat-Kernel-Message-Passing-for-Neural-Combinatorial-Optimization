@@ -1,0 +1,79 @@
+sub_exp,param,model,label,gap_vs_2opt
+8a_noise,0.0,GNN,GNN Baseline,3.8620571598138773
+8a_noise,0.0,GAT,GAT Baseline,3.5143537019777025
+8a_noise,0.0,HeatKernelFeatureGNN,GNN + HK Features,3.888041054268901
+8a_noise,0.0,HeatKernelDistanceGNN,GNN + HK Distance,3.76684944736789
+8a_noise,0.0,HeatKernelFull,HK Full (Ours),3.4152353187229063
+8a_noise,0.0,HeatKernelHierarchical,HK Hierarchical,3.2946662281489854
+8a_noise,0.01,GNN,GNN Baseline,1.3984624772853826
+8a_noise,0.01,GAT,GAT Baseline,1.9300563189085331
+8a_noise,0.01,HeatKernelFeatureGNN,GNN + HK Features,1.0618612627191988
+8a_noise,0.01,HeatKernelDistanceGNN,GNN + HK Distance,0.7644564314205342
+8a_noise,0.01,HeatKernelFull,HK Full (Ours),0.7644564314205342
+8a_noise,0.01,HeatKernelHierarchical,HK Hierarchical,1.2657597641424065
+8a_noise,0.05,GNN,GNN Baseline,3.0514128451738185
+8a_noise,0.05,GAT,GAT Baseline,3.5147362952355947
+8a_noise,0.05,HeatKernelFeatureGNN,GNN + HK Features,2.9896768904362916
+8a_noise,0.05,HeatKernelDistanceGNN,GNN + HK Distance,3.6202649321389018
+8a_noise,0.05,HeatKernelFull,HK Full (Ours),3.312549450137911
+8a_noise,0.05,HeatKernelHierarchical,HK Hierarchical,3.312549450137911
+8a_noise,0.1,GNN,GNN Baseline,3.7096271134574725
+8a_noise,0.1,GAT,GAT Baseline,3.560040269725013
+8a_noise,0.1,HeatKernelFeatureGNN,GNN + HK Features,4.198029506590483
+8a_noise,0.1,HeatKernelDistanceGNN,GNN + HK Distance,3.2891308272502036
+8a_noise,0.1,HeatKernelFull,HK Full (Ours),3.7052317132165826
+8a_noise,0.1,HeatKernelHierarchical,HK Hierarchical,3.625538463198534
+8b_topology,uniform,GNN,GNN Baseline,6.216608735079424
+8b_topology,uniform,GAT,GAT Baseline,4.044187324711824
+8b_topology,uniform,HeatKernelFeatureGNN,GNN + HK Features,3.986415960941219
+8b_topology,uniform,HeatKernelDistanceGNN,GNN + HK Distance,3.84666932609891
+8b_topology,uniform,HeatKernelFull,HK Full (Ours),4.302183094619387
+8b_topology,uniform,HeatKernelHierarchical,HK Hierarchical,3.4380193561347507
+8b_topology,clustered,GNN,GNN Baseline,1.1328699759749532
+8b_topology,clustered,GAT,GAT Baseline,1.4776028047311107
+8b_topology,clustered,HeatKernelFeatureGNN,GNN + HK Features,0.9528932382234012
+8b_topology,clustered,HeatKernelDistanceGNN,GNN + HK Distance,1.826651080284207
+8b_topology,clustered,HeatKernelFull,HK Full (Ours),2.660806693579085
+8b_topology,clustered,HeatKernelHierarchical,HK Hierarchical,1.6129194289550397
+8b_topology,diagonal,GNN,GNN Baseline,1.1945340684139698
+8b_topology,diagonal,GAT,GAT Baseline,1.2097355980969984
+8b_topology,diagonal,HeatKernelFeatureGNN,GNN + HK Features,1.2586827846026554
+8b_topology,diagonal,HeatKernelDistanceGNN,GNN + HK Distance,1.61140947838403
+8b_topology,diagonal,HeatKernelFull,HK Full (Ours),1.5511034403237223
+8b_topology,diagonal,HeatKernelHierarchical,HK Hierarchical,1.61140947838403
+8b_topology,mixed,GNN,GNN Baseline,3.1157012400464072
+8b_topology,mixed,GAT,GAT Baseline,2.2181077033557277
+8b_topology,mixed,HeatKernelFeatureGNN,GNN + HK Features,2.969132476306434
+8b_topology,mixed,HeatKernelDistanceGNN,GNN + HK Distance,2.6225134983220357
+8b_topology,mixed,HeatKernelFull,HK Full (Ours),2.6498860898584384
+8b_topology,mixed,HeatKernelHierarchical,HK Hierarchical,2.6225134983220357
+8c_scale,20,GNN,GNN Baseline,6.078899998101406
+8c_scale,20,GAT,GAT Baseline,6.280499997956213
+8c_scale,20,HeatKernelFeatureGNN,GNN + HK Features,15.541100001428276
+8c_scale,20,HeatKernelDistanceGNN,GNN + HK Distance,27.093700002296828
+8c_scale,20,HeatKernelFull,HK Full (Ours),38.06600000098115
+8c_scale,20,HeatKernelHierarchical,HK Hierarchical,14.88009999593487
+8c_scale,50,GNN,GNN Baseline,4.084600004716776
+8c_scale,50,GAT,GAT Baseline,5.633699998725206
+8c_scale,50,HeatKernelFeatureGNN,GNN + HK Features,15.889200003584847
+8c_scale,50,HeatKernelDistanceGNN,GNN + HK Distance,23.4783999985666
+8c_scale,50,HeatKernelFull,HK Full (Ours),44.51680000056513
+8c_scale,50,HeatKernelHierarchical,HK Hierarchical,18.498299999919254
+8c_scale,100,GNN,GNN Baseline,5.653000000165775
+8c_scale,100,GAT,GAT Baseline,5.236099998001009
+8c_scale,100,HeatKernelFeatureGNN,GNN + HK Features,14.62560000072699
+8c_scale,100,HeatKernelDistanceGNN,GNN + HK Distance,49.866900000779424
+8c_scale,100,HeatKernelFull,HK Full (Ours),31.520699994871393
+8c_scale,100,HeatKernelHierarchical,HK Hierarchical,22.470800002338365
+8c_scale,200,GNN,GNN Baseline,4.228300000249874
+8c_scale,200,GAT,GAT Baseline,7.7459000021917745
+8c_scale,200,HeatKernelFeatureGNN,GNN + HK Features,18.16829999734182
+8c_scale,200,HeatKernelDistanceGNN,GNN + HK Distance,22.062999996705912
+8c_scale,200,HeatKernelFull,HK Full (Ours),31.803099998796824
+8c_scale,200,HeatKernelHierarchical,HK Hierarchical,18.382300004304852
+8c_scale,500,GNN,GNN Baseline,6.000900000799447
+8c_scale,500,GAT,GAT Baseline,5.854400005773641
+8c_scale,500,HeatKernelFeatureGNN,GNN + HK Features,20.409600001585204
+8c_scale,500,HeatKernelDistanceGNN,GNN + HK Distance,13.681799995538313
+8c_scale,500,HeatKernelFull,HK Full (Ours),20.12309999554418
+8c_scale,500,HeatKernelHierarchical,HK Hierarchical,14.96979999501491
